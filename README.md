@@ -12,7 +12,6 @@ I build the harness around the model: MCP servers, agent skills, subagents, cont
 
 - [Aurora](https://github.com/Elinzar/aurora) — a personal finance agent for bank statements: WebGL field and charts, Deno host, and an agent that points at the screen and explains the numbers
 - [MCP Anomaly Detection Framework](https://github.com/LucasTechera/FinalProjectADF) — FastMCP server exposing tools to Claude over stdio, in front of an Elasticsearch + MongoDB pipeline (UTEC final project, 5/5)
-- [accounting-test-data](https://github.com/Elinzar/accounting-test-data) — 3 banks, 3 formats, 26 parsing traps, 64 verification checks
 - Cashier — Kotlin Multiplatform POS client + Cloudflare Workers API, contract-first (private)
 
 **How I work**: contracts before code · ADRs · delivery ledger · definition of done · AI coding agents with review and tests
